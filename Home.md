@@ -2,7 +2,7 @@
 
 > **Backend concepts, explained by the problem they solve, not by the definition they come with.**
 
-Welcome! This is my **living handbook** for backend engineering. From time to time I share what I learn: one concept, one page, with the *why* before the *what*, and a diagram to make it stick.
+Welcome! This is my **living handbook** for backend engineering. From time to time I share what I've picked up working as a backend engineer: one concept, one page, with the *why* before the *what*, and a diagram to make it stick.
 
 It's not a course and it's never "finished". New pages get added whenever there's something worth writing down.
 
@@ -24,8 +24,6 @@ mindmap
       Decorator
       CQRS
       Circuit Breaker
-    Coming next
-      Whatever I learn next
 ```
 
 ---
