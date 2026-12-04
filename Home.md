@@ -40,19 +40,6 @@ mindmap
 
 ---
 
-## 🧭 How every page is written
-
-```mermaid
-flowchart LR
-    P["The Problem<br/>what hurts without it"] --> S["The Idea<br/>how the concept fixes it"]
-    S --> D["A Diagram<br/>see it, don't memorize it"]
-    D --> W["When to use it<br/>and when not to"]
-```
-
-You don't need to memorize definitions. You need to **recognize the problem**, and then know which tool fits it.
-
----
-
 ## 💬 Feedback
 
 Spotted a mistake, or want a topic covered? [Open an issue](https://github.com/Abdelrahman-7z7/backend-handbook/issues) on the repo.
