@@ -33,6 +33,7 @@ mindmap
 | Page | What you'll get | Status |
 | ---- | --------------- | :----: |
 | [Design Patterns](Design-Patterns) | 10 patterns every backend ends up using, each with the real problem it solves and a diagram | ✅ Published |
+| [Caching](Caching) | 16 caching concepts, from hit rate and TTL to stampede, hot keys and failover | ✅ Published |
 
 > More pages will show up in this table as I publish them. Check the sidebar too.
 
