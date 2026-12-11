@@ -24,6 +24,23 @@ mindmap
       Decorator
       CQRS
       Circuit Breaker
+    Caching
+      What a cache is
+      Hit, miss, hit rate
+      Cache-aside
+      TTL
+      Eviction and LRU
+      Sizing
+      Key design
+      Write patterns
+      Delete, not update
+      Stampede
+      Avalanche
+      Penetration
+      CDN and app cache
+      Distributed caching
+      Hot keys
+      Failover and cold start
 ```
 
 ---
